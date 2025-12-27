@@ -48,9 +48,9 @@ def show_flashing_window(title, duration_seconds=DEFAULT_ALERT_TIME):
             root = tk.Tk()
             root.title(title)
             root.attributes("-topmost", True)
-            root.geometry("520x520+200+200")
+            root.geometry("1300x1300+200+200")
 
-            label = tk.Label(root, text=title, font=("Arial", 20))
+            label = tk.Label(root, text=title, font=("Arial", 48))
             label.pack(expand=True, fill="both")
 
             colors = ["red", "white"]
